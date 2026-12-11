@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tumbas Bakso Bakar Mas Iyan - Pedas Manis Bikin Nagih!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-amber-50/40 text-stone-800 pb-24">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-orange-100 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl">🍢</span>
+                <div>
+                    <h1 class="font-extrabold text-lg leading-tight text-red-700">Tumbas Bakso Bakar</h1>
+                    <p class="text-xs font-semibold text-orange-600">Mas Iyan</p>
+                </div>
+            </div>
+            <div class="hidden md:flex gap-6 text-sm font-semibold text-stone-600">
+                <a href="#menu" class="hover:text-red-600 transition">Daftar Menu</a>
+                <a href="#keunggulan" class="hover:text-red-600 transition">Kenapa Harus Coba?</a>
+                <a href="#lokasi" class="hover:text-red-600 transition">Lokasi & Jam Buka</a>
+            </div>
+            <a href="#menu" class="bg-red-600 hover:bg-red-700 text-white text-sm font-bold px-4 py-2 rounded-full shadow transition">
+                Pesan Sekarang
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-gradient-to-br from-red-700 via-red-600 to-orange-500 text-white overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4 text-center md:text-left">
+                <span class="inline-block bg-amber-400 text-red-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+                    🔥 Dibakar Dadakan Saat Dipesan
+                </span>
+                <h2 class="text-3xl md:text-5xl font-extrabold leading-tight">
+                    Tumbas Bakso Bakar Mas Iyan
+                </h2>
+                <p class="text-orange-100 text-base md:text-lg leading-relaxed">
+                    Bakso daging sapi pilihan dengan bumbu oles rahasia meresap sampai ke dalam. Tersedia level pedas sesuai nyalimu!
+                </p>
+                <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+                    <a href="#menu" class="bg-amber-400 hover:bg-amber-300 text-red-950 font-extrabold px-6 py-3.5 rounded-xl shadow-lg text-center transition transform hover:-translate-y-0.5">
+                        Lihat Menu & Harga 👇
+                    </a>
+                    <a href="#lokasi" class="bg-white/15 hover:bg-white/25 backdrop-blur border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl text-center transition">
+                        Cek Lokasi Gerai
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <!-- Ganti src dengan foto asli Bakso Bakar Mas Iyan -->
+                <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=80" 
+                     alt="Bakso Bakar Mas Iyan" 
+                     class="w-full h-64 md:h-80 object-cover rounded-2xl shadow-2xl border-4 border-white/20">
+                <div class="absolute -bottom-3 -left-3 bg-white text-stone-800 px-4 py-2 rounded-xl shadow-lg flex items-center gap-2">
+                    <span class="text-xl">⭐</span>
+                    <div>
+                        <p class="text-xs text-stone-500 font-medium">Harga Mulai</p>
+                        <p class="font-extrabold text-red-600 text-sm">Rp 1.000 / Tusuk</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Keunggulan Singkat -->
+    <section id="keunggulan" class="max-w-5xl mx-auto px-4 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-white p-5 rounded-2xl border border-orange-100 shadow-sm flex items-start gap-4">
+                <div class="bg-red-100 text-red-600 p-3 rounded-xl text-2xl">🥩</div>
+                <div>
+                    <h3 class="font-bold text-stone-800">Full Daging Kerasa</h3>
+                    <p class="text-sm text-stone-600 mt-1">Tekstur kenyal pas, bukan sekadar tepung. Gurih sejak gigitan pertama.</p>
+                </div>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-orange-100 shadow-sm flex items-start gap-4">
+                <div class="bg-orange-100 text-orange-600 p-3 rounded-xl text-2xl">🌶️</div>
+                <div>
+                    <h3 class="font-bold text-stone-800">Bumbu Oles Karamel</h3>
+                    <p class="text-sm text-stone-600 mt-1">Perpaduan kecap manis pilihan, rempah gurih, dan sambal rawit asli.</p>
+                </div>
+            </div>
+            <div class="bg-white p-5 rounded-2xl border border-orange-100 shadow-sm flex items-start gap-4">
+                <div class="bg-amber-100 text-amber-600 p-3 rounded-xl text-2xl">⚡</div>
+                <div>
+                    <h3 class="font-bold text-stone-800">Bisa Pesan Dulu via WA</h3>
+                    <p class="text-sm text-stone-600 mt-1">Antrean panjang? Tinggal klik menu di bawah, sampai lokasi tinggal ambil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Menu Interaktif -->
+    <section id="menu" class="max-w-5xl mx-auto px-4 py-6">
+        <div class="text-center mb-8">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-stone-900">Pilih Menu Favoritmu</h2>
+            <p class="text-stone-600 text-sm mt-1">Klik tombol <b>+ Tambah</b> untuk otomatis menghitung total & kirim ke WhatsApp Mas Iyan</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="menu-container">
+            <!-- Item menu akan di-render otomatis oleh JavaScript di bawah -->
+        </div>
+
+        <!-- Pilihan Level Pedas -->
+        <div class="mt-8 bg-white p-5 rounded-2xl border border-orange-200 shadow-sm">
+            <label class="block font-bold text-stone-800 mb-3">Pilih Level Kepedasan:</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" id="level-pedas">
+                <button type="button" onclick="setLevel('Tidak Pedas (Manis Gurih)')" class="level-btn active-level border-2 border-red-600 bg-red-50 text-red-700 font-bold py-2 px-3 rounded-xl text-sm transition">
+                    🍯 Tidak Pedas
+                </button>
+                <button type="button" onclick="setLevel('Pedas Sedang')" class="level-btn border border-stone-200 text-stone-600 font-semibold py-2 px-3 rounded-xl text-sm hover:border-red-300 transition">
+                    🌶️ Pedas Sedang
+                </button>
+                <button type="button" onclick="setLevel('Pedas Nampol')" class="level-btn border border-stone-200 text-stone-600 font-semibold py-2 px-3 rounded-xl text-sm hover:border-red-300 transition">
+                    🔥 Pedas Nampol
+                </button>
+                <button type="button" onclick="setLevel('Campur / Pisah Sambal')" class="level-btn border border-stone-200 text-stone-600 font-semibold py-2 px-3 rounded-xl text-sm hover:border-red-300 transition">
+                    🥡 Pisah Sambal
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lokasi & Jam Buka -->
+    <section id="lokasi" class="max-w-5xl mx-auto px-4 py-10">
+        <div class="bg-white rounded-2xl border border-orange-100 shadow-sm overflow-hidden grid md:grid-cols-2">
+            <div class="p-6 md:p-8 flex flex-col justify-center space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-red-600">Mampir Langsung</span>
+                <h3 class="text-2xl font-extrabold text-stone-900">Lokasi & Jam Operasional</h3>
+                <div class="space-y-3 text-sm text-stone-600">
+                    <p class="flex items-start gap-3">
+                        <span class="text-lg">📍</span>
+                        <span><b>Alamat:</b> Jl. Contoh Alamat Gerai No. 12 (Depan Minimarket / Alun-alun), Cilacap / Kebumen</span>
+                    </p>
+                    <p class="flex items-start gap-3">
+                        <span class="text-lg">⏰</span>
+                        <span><b>Jam Buka:</b> Setiap Hari, Pukul 15.00 – 22.00 WIB (Atau sampai habis)</span>
+                    </p>
+                    <p class="flex items-start gap-3">
+                        <span class="text-lg">🛵</span>
+                        <span><b>Layanan:</b> Bungkus (Take Away), Pesan Ambil (Pre-Order WA), & Delivery Area Terdekat</span>
+                    </p>
+                </div>
+                <div class="pt-2">
+                    <a href="https://maps.google.com" target="_blank" class="inline-flex items-center gap-2 bg-stone-900 hover:bg-stone-800 text-white text-sm font-bold px-5 py-3 rounded-xl transition">
+                        🗺️ Buka di Google Maps
+                    </a>
+                </div>
+            </div>
+            <div class="bg-orange-100 min-h-[240px] flex items-center justify-center p-6 text-center">
+                <!-- Kamu bisa mengganti bagian ini dengan iframe Google Maps asli -->
+                <div class="space-y-2">
+                    <span class="text-4xl">🏪</span>
+                    <p class="font-bold text-stone-800">Area Peta Google Maps</p>
+                    <p class="text-xs text-stone-600 max-w-xs">Tempelkan kode embed iframe Google Maps warung Mas Iyan di bagian ini agar pembeli mudah menemukan titik lokasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-xs text-stone-500 py-6 border-t border-orange-100">
+        <p>© 2026 <b>Tumbas Bakso Bakar Mas Iyan</b>. Dibuat dengan penuh selera.</p>
+    </footer>
+
+    <!-- Floating Bar Keranjang WhatsApp -->
+    <div id="cart-bar" class="fixed bottom-0 left-0 right-0 bg-white border-t border-orange-200 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] p-3 z-50 transition-transform duration-300 translate-y-full">
+        <div class="max-w-5xl mx-auto flex items-center justify-between gap-4">
+            <div>
+                <p class="text-xs text-stone-500 font-medium"><span id="total-items">0</span> Item • <span id="selected-level-text" class="text-red-600 font-semibold">Tidak Pedas</span></p>
+                <p class="text-lg font-extrabold text-stone-900" id="total-price">Rp 0</p>
+            </div>
+            <button onclick="checkoutWA()" class="bg-green-600 hover:bg-green-700 text-white font-bold px-5 py-3 rounded-xl shadow-md flex items-center gap-2 text-sm transition">
+                <span>Pesan via WhatsApp</span>
+                <span>➔</span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // GANTI NOMOR WHATSAPP MAS IYAN DI SINI (Awali dengan 62)
+        const NOMOR_WA = "6281234567890";
+
+        // DAFTAR MENU (Mudah diedit harga & namanya)
+        const menus = [
+            {
+                id: 1,
+                name: "Bakso Bakar Original (Isi 5 Tusuk)",
+                price: 5000,
+                desc: "Bakso sapi halus dibakar dengan olesan bumbu kecap rempah khas Mas Iyan.",
+                badge: "Terlaris",
+                img: "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 2,
+                name: "Bakso Bakar Jumbo Urat (1 Tusuk)",
+                price: 4000,
+                desc: "Ukuran besar dengan tekstur urat sapi asli yang mantap dan juicy.",
+                badge: "Favorit",
+                img: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 3,
+                name: "Bakso Bakar Mercon (Isi 5 Tusuk)",
+                price: 6000,
+                desc: "Ekstra baluran sambal rawit merah ulek sebelum dan sesudah dibakar.",
+                badge: "Pedas!",
+                img: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 4,
+                name: "Sosis Bakar Sapi Jumbo",
+                price: 5000,
+                desc: "Sosis sapi berkualitas dipotong ulir, mekar sempurna dengan saus BBQ & mayones.",
+                badge: "",
+                img: "https://images.unsplash.com/photo-1595295333158-4742f28fbd85?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 5,
+                name: "Paket Puas Campur (10 Tusuk)",
+                price: 10000,
+                desc: "Kombinasi Bakso Original + Bakso Mercon + Tahu Bakso Bakar lebih hemat.",
+                badge: "Hemat",
+                img: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&q=80"
+            },
+            {
+                id: 6,
+                name: "Es Teh Manis Jumbo",
+                price: 3000,
+                desc: "Penawar pedas paling pas, teh seduh wangi dengan gula asli.",
+                badge: "Segar",
+                img: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=500&q=80"
+            }
+        ];
+
+        let cart = {};
+        let selectedLevel = "Tidak Pedas (Manis Gurih)";
+
+        function formatRupiah(angka) {
+            return "Rp " + angka.toLocaleString("id-ID");
+        }
+
+        function renderMenu() {
+            const container = document.getElementById("menu-container");
+            container.innerHTML = menus.map(item => {
+                const qty = cart[item.id] || 0;
+                return `
+                <div class="bg-white rounded-2xl border border-orange-100 shadow-sm overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-44 bg-stone-100">
+                            <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover">
+                            ${item.badge ? `<span class="absolute top-3 left-3 bg-red-600 text-white text-xs font-bold px-2.5 py-1 rounded-lg shadow">${item.badge}</span>` : ''}
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-bold text-stone-900 text-base">${item.name}</h3>
+                            <p class="text-xs text-stone-500 mt-1 line-clamp-2">${item.desc}</p>
+                        </div>
+                    </div>
+                    <div class="px-4 pb-4 pt-2 flex items-center justify-between border-t border-stone-100">
+                        <span class="font-extrabold text-red-600">${formatRupiah(item.price)}</span>
+                        ${qty === 0 ? `
+                            <button onclick="updateQty(${item.id}, 1)" class="bg-orange-100 hover:bg-red-600 text-red-700 hover:text-white font-bold text-xs px-4 py-2 rounded-xl transition">
+                                + Tambah
+                            </button>
+                        ` : `
+                            <div class="flex items-center gap-2 bg-red-50 border border-red-200 rounded-xl px-2 py-1">
+                                <button onclick="updateQty(${item.id}, -1)" class="w-6 h-6 bg-white rounded-lg font-bold text-red-600 shadow-sm">-</button>
+                                <span class="font-bold text-sm w-5 text-center">${qty}</span>
+                                <button onclick="updateQty(${item.id}, 1)" class="w-6 h-6 bg-red-600 rounded-lg font-bold text-white shadow-sm">+</button>
+                            </div>
+                        `}
+                    </div>
+                </div>
+                `;
+            }).join("");
+        }
+
+        function updateQty(id, change) {
+            cart[id] = (cart[id] || 0) + change;
+            if (cart[id] <= 0) delete cart[id];
+            renderMenu();
+            updateCartBar();
+        }
+
+        function setLevel(level) {
+            selectedLevel = level;
+            document.getElementById("selected-level-text").innerText = level;
+            document.querySelectorAll(".level-btn").forEach(btn => {
+                btn.className = "level-btn border border-stone-200 text-stone-600 font-semibold py-2 px-3 rounded-xl text-sm hover:border-red-300 transition";
+            });
+            event.target.className = "level-btn border-2 border-red-600 bg-red-50 text-red-700 font-bold py-2 px-3 rounded-xl text-sm transition";
+        }
+
+        function updateCartBar() {
+            const bar = document.getElementById("cart-bar");
+            let totalItems = 0;
+            let totalPrice = 0;
+
+            for (const [id, qty] of Object.entries(cart)) {
+                const item = menus.find(m => m.id == id);
+                if (item) {
+                    totalItems += qty;
+                    totalPrice += item.price * qty;
+                }
+            }
+
+            document.getElementById("total-items").innerText = totalItems;
+            document.getElementById("total-price").innerText = formatRupiah(totalPrice);
+
+            if (totalItems > 0) {
+                bar.classList.remove("translate-y-full");
+            } else {
+                bar.classList.add("translate-y-full");
+            }
+        }
+
+        function checkoutWA() {
+            let pesan = "Halo *Bakso Bakar Mas Iyan*, saya mau *Tumbas* (pesan) menu berikut:\n\n";
+            let total = 0;
+
+            for (const [id, qty] of Object.entries(cart)) {
+                const item = menus.find(m => m.id == id);
+                if (item) {
+                    const subtotal = item.price * qty;
+                    total += subtotal;
+                    pesan += `• ${item.name} (${qty}x) = ${formatRupiah(subtotal)}\n`;
+                }
+            }
+
+            pesan += `\n*Level Pedas:* ${selectedLevel}`;
+            pesan += `\n*Total Estimasi:* ${formatRupiah(total)}`;
+            pesan += `\n\nMohon info apakah stok tersedia? Terima kasih! 🙏`;
+
+            const url = `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(pesan)}`;
+            window.open(url, "_blank");
+        }
+
+        renderMenu();
+    </script>
+</body>
+</html>
